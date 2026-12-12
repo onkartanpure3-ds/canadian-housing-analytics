@@ -92,3 +92,38 @@ Statistics Canada + Bank of Canada (Official Data)
 ## 📫 Connect
 - **LinkedIn:** https://www.linkedin.com/in/akshay-tanpure/
 - **GitHub:** https://github.com/Akshay-Tanpure
+
+## Data Quality Validation - Onkar Tanpure
+
+Extended the original Canadian Housing Analytics project
+with automated Python-based data quality validation.
+
+### Key Contributions
+
+- Automated dataset validation using Python and Pandas.
+- Missing value detection.
+- Duplicate record identification.
+- Numerical data consistency checks.
+
+### Housing Starts Dataset - Validation Results
+
+| Metric | Result |
+|---|---:|
+| Total Records | 56,348 |
+| Total Columns | 17 |
+| Duplicate Records | 0 |
+| Invalid Numeric Values | 0 |
+| Missing Housing Values | 0 |
+
+### How to Run
+
+```bash
+pip install pandas
+python scripts/data_quality_check.py
+```
+
+### Credits
+
+- Original project: [Akshay Tanpure](https://github.com/Akshay-Tanpure/canadian-housing-analytics)
+- Data quality enhancement: [Onkar Tanpure](https://github.com/onkartanpure3-ds)
+
