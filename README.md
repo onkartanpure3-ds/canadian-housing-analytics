@@ -206,10 +206,6 @@ python scripts/data_quality_check.py
 
 | Contribution | Author |
 |---|---|
-| Original project: pipeline, SQL analysis and dashboard | [Akshay Tanpure](https://github.com/Akshay-Tanpure/canadian-housing-analytics) |
-| Data quality validation | [Onkar Tanpure](https://github.com/onkartanpure3-ds) |
+| Original project: pipeline, SQL analysis | [Akshay Tanpure](https://github.com/Akshay-Tanpure/canadian-housing-analytics) |
+| Data quality validation and dashboard | [Onkar Tanpure](https://github.com/onkartanpure3-ds) |
 
-## 📫 Connect with the original author
-
-- **LinkedIn:** [akshay-tanpure](https://www.linkedin.com/in/akshay-tanpure/)
-- **GitHub:** [Akshay-Tanpure](https://github.com/Akshay-Tanpure)
